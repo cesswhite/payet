@@ -55,3 +55,7 @@ El HTML inicial incluye el mismo formulario, encabezados y tablas vacías visibl
 2. «¿Dónde se guardan mis pagos y qué ocurre si borro el navegador?» Empieza por `composables/services.ts::services` y `nuxt.config.ts`; no inspecciones datos personales.
 3. «¿Qué pasa cuando marco un servicio como pagado?» Sigue `Services.vue` → `onDoneService` → `getDoneServices` → `ServicesDone.vue`.
 4. «¿Qué URL debe indexar Google y por qué una ruta inventada da 404?» Revisa `nuxt.config.ts`, `server/middleware/public-paths.ts` y `public/sitemap.xml`.
+
+## Visit analytics
+
+Production visit measurement uses Cloudflare Web Analytics. See [analytics.md](analytics.md) for the property, hostname filtering, environment override, and verification.
